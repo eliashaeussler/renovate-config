@@ -14,7 +14,7 @@ permissions:
 jobs:
   prepare:
     name: 'Prepare workflow'
-    uses: eliashaeussler/gha/.github/workflows/preparation.yaml@d0c78d2dd7f2d10ec208b4de6a1bab02cd89ab43 # 1.1.26
+    uses: eliashaeussler/gha/.github/workflows/preparation.yaml@b1cfaf51e13c44a99cf323519ebe66d77e9f8d29 # 1.1.36
 
   checks:
     name: 'Checks'
@@ -26,4 +26,4 @@ jobs:
       contents: read
       security-events: write
 
-    uses: eliashaeussler/gha/.github/workflows/checks.yaml@d0c78d2dd7f2d10ec208b4de6a1bab02cd89ab43 # 1.1.26
+    uses: eliashaeussler/gha/.github/workflows/checks.yaml@b1cfaf51e13c44a99cf323519ebe66d77e9f8d29 # 1.1.36
